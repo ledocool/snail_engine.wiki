@@ -7,8 +7,11 @@
 * Variables and public class members should be named in camel case, starting with lowercase letter.
 * Private and protected class members should be prefixed with "_"
 * Opening curly bracket after function, struct, namespace or class declaration should be on new line while brackets after if and for statements should share the same line as statement they were written for.
+* Code must be encased in #ifndef/#define statements to ensure single inclusion of file during preprocessing.
 * A soft limit of 80 symbols per line should be enforced.
 ```cpp
+#ifndef MY_FILENAME_CPP
+#define MY_FILENAME_CPP
  int main()
  {
     SomePublicFunction();
@@ -35,4 +38,5 @@
     }
     bool _somePrivateValue;
  }
+#endif // MY_FILENAME_CPP
 ```
