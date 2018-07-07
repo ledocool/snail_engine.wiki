@@ -8,11 +8,11 @@
 * Private and protected class members should be prefixed with "_"
 * Opening curly bracket after function, struct, namespace or class declaration should be on new line while brackets after if and for statements should share the same line as statement they were written for.
 * A soft limit of 80 symbols per line should be enforced.
-
-`int main()`
-`{`
-    `SomePublicFunction();`
-`}`
+```cpp
+ int main()
+ {
+    SomePublicFunction();
+ }
 
  class SomeClass
  {
@@ -35,4 +35,4 @@
     }
     bool _somePrivateValue;
  }
-
+```
