@@ -14,25 +14,25 @@
     `SomePublicFunction();`
 `}`
 
-`class SomeClass `
-`{`
-    `public:`
-    `int SomePublicFuntion()`
-    `{`
-        `if (_somePrivateValue) {`
-        `//do stuff`
-        `}`
-        `return 0;`
-    `}`
-    `int someVariable;`
+ class SomeClass
+ {
+    public:
+    int SomePublicFuntion()
+    {
+        if (_somePrivateValue) {
+        //do stuff
+        }
+        return 0;
+    }
+    int someVariable;
 
-    `private:`
-    `int somePrivateFunction()`
-    `{`
-        `for (int i=0; i<100; i++) {`
-        `}`
-        `return 0;`
-    `}`
-    `bool _somePrivateValue;`
-`}`
+    private:
+    int somePrivateFunction()
+    {
+        for (int i=0; i<100; i++) {
+        }
+        return 0;
+    }
+    bool _somePrivateValue;
+ }
 
